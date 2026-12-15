@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    @apply bg-[#F8FAFC] text-[#0F172A] antialiased transition-colors duration-150;
+  }
+
+  .dark body {
+    @apply bg-[#071124] text-[#F1F5F9];
+  }
+}
