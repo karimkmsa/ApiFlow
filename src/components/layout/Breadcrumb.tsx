@@ -10,11 +10,7 @@ export function Breadcrumb({ label }: { label: string }) {
     .filter(Boolean);
 
   return (
-<<<<<<< HEAD
-    <nav className="flex min-w-0 items-center gap-1.5 text-xs">
-=======
     <nav className="hidden min-w-0 items-center gap-1.5 text-xs sm:flex">
->>>>>>> origin/responsive
       {parts.map((part, index) => {
         const isLast = index === parts.length - 1;
         return (

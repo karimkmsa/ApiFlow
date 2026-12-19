@@ -15,21 +15,13 @@ export function AccountActions() {
       <div className="flex items-center gap-1.5">
         <Link
           href="/login"
-<<<<<<< HEAD
-          className="inline-flex h-8 items-center rounded-lg border border-slate-200/80 bg-white px-3 text-xs font-medium text-slate-700 hover:bg-slate-50 dark:border-[#1E3B6B] dark:bg-[#0B2145] dark:text-slate-100 dark:hover:bg-[#113063]"
-=======
           className="inline-flex h-8 items-center rounded-lg border border-slate-200/80 bg-white px-2 text-xs font-medium text-slate-700 hover:bg-slate-50 sm:px-3 dark:border-[#1E3B6B] dark:bg-[#0B2145] dark:text-slate-100 dark:hover:bg-[#113063]"
->>>>>>> origin/responsive
         >
           Login
         </Link>
         <Link
           href="/register"
-<<<<<<< HEAD
-          className="inline-flex h-8 items-center rounded-lg bg-[#0EA5E9] px-3 text-xs font-semibold text-white hover:bg-[#0284C7]"
-=======
           className="inline-flex h-8 items-center rounded-lg bg-[#0EA5E9] px-2 text-xs font-semibold text-white hover:bg-[#0284C7] sm:px-3"
->>>>>>> origin/responsive
         >
           Sign Up
         </Link>

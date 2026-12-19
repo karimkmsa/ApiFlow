@@ -30,11 +30,7 @@ export function ThemeToggle() {
             aria-label={label}
             title={label}
             onClick={() => setTheme(value)}
-<<<<<<< HEAD
-            className={`inline-flex h-7 w-7 items-center justify-center rounded-md transition ${
-=======
             className={`inline-flex h-6 w-6 items-center justify-center rounded-md transition sm:h-7 sm:w-7 ${
->>>>>>> origin/responsive
               active
                 ? 'bg-white text-sky-600 shadow-sm dark:bg-[#113063] dark:text-sky-200'
                 : 'text-slate-400 hover:text-slate-700 dark:text-sky-200/50 dark:hover:text-sky-100'
