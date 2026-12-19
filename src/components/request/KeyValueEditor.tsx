@@ -35,7 +35,11 @@ export function KeyValueEditor({
 
   return (
     <div className="space-y-2.5">
+<<<<<<< HEAD
       <div className="grid grid-cols-[28px_1fr_1fr_32px] gap-2 px-1 text-[11px] font-medium text-slate-400">
+=======
+      <div className="grid grid-cols-[24px_1fr_1fr_28px] gap-1.5 px-1 text-[11px] font-medium text-slate-400 sm:grid-cols-[28px_1fr_1fr_32px] sm:gap-2">
+>>>>>>> origin/responsive
         <span>On</span>
         <span>Key</span>
         <span>Value</span>
@@ -45,7 +49,11 @@ export function KeyValueEditor({
       {rows.map((row) => (
         <div
           key={row.id}
+<<<<<<< HEAD
           className="grid grid-cols-[28px_1fr_1fr_32px] items-center gap-2"
+=======
+          className="grid grid-cols-[24px_1fr_1fr_28px] items-center gap-1.5 sm:grid-cols-[28px_1fr_1fr_32px] sm:gap-2"
+>>>>>>> origin/responsive
         >
           <input
             type="checkbox"

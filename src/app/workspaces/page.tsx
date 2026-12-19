@@ -95,15 +95,24 @@ export default function WorkspacesPage() {
                 </p>
               </div>
 
+<<<<<<< HEAD
               <div className="flex items-center gap-3">
                 <span className="text-xs text-slate-400 dark:text-sky-200/60">
+=======
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="whitespace-nowrap text-xs text-slate-400 dark:text-sky-200/60">
+>>>>>>> origin/responsive
                   Showing {visibleWorkspaces.length} workspaces
                 </span>
 
                 <button
                   type="button"
                   onClick={openCreateForm}
+<<<<<<< HEAD
                   className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-[#0EA5E9] to-[#2563EB] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:opacity-95"
+=======
+                  className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-[#0EA5E9] to-[#2563EB] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:opacity-95 sm:w-auto"
+>>>>>>> origin/responsive
                 >
                   <Plus className="h-4 w-4" />
                   <span>Create Workspace</span>
