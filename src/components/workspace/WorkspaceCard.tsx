@@ -44,9 +44,7 @@ export function WorkspaceCard({
               </button>
             )}
 
-            <span className="p-1.5 text-slate-400 dark:text-sky-200/60">
-              <MoreVertical className="h-4 w-4" />
-            </span>
+   
           </div>
         </div>
 
