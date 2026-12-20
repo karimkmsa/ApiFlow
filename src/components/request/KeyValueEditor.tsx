@@ -35,7 +35,7 @@ export function KeyValueEditor({
 
   return (
     <div className="space-y-2.5">
-      <div className="grid grid-cols-[24px_1fr_1fr_28px] gap-1.5 px-1 text-[11px] font-medium text-slate-400 sm:grid-cols-[28px_1fr_1fr_32px] sm:gap-2">
+      <div className="hidden grid-cols-[24px_1fr_1fr_28px] gap-1.5 px-1 text-[11px] font-medium text-slate-400 sm:grid sm:grid-cols-[28px_minmax(0,1fr)_minmax(0,1fr)_32px] sm:gap-2">
         <span>On</span>
         <span>Key</span>
         <span>Value</span>
@@ -45,7 +45,7 @@ export function KeyValueEditor({
       {rows.map((row) => (
         <div
           key={row.id}
-          className="grid grid-cols-[24px_1fr_1fr_28px] items-center gap-1.5 sm:grid-cols-[28px_1fr_1fr_32px] sm:gap-2"
+          className="grid grid-cols-[24px_minmax(0,1fr)_28px] items-center gap-1.5 sm:grid-cols-[28px_minmax(0,1fr)_minmax(0,1fr)_32px] sm:gap-2"
         >
           <input
             type="checkbox"
@@ -58,19 +58,19 @@ export function KeyValueEditor({
             value={row.key}
             placeholder="Key"
             onChange={(e) => updateRow(row.id, 'key', e.target.value)}
-            className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 font-mono text-xs outline-none focus:border-[#0EA5E9] dark:border-[#1E2D4A] dark:bg-[#081226]"
+            className="col-start-2 row-start-1 w-full min-w-0 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 font-mono text-xs outline-none focus:border-[#0EA5E9] dark:border-[#1E2D4A] dark:bg-[#081226]"
           />
           <input
             type="text"
             value={row.value}
             placeholder="Value"
             onChange={(e) => updateRow(row.id, 'value', e.target.value)}
-            className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 font-mono text-xs outline-none focus:border-[#0EA5E9] dark:border-[#1E2D4A] dark:bg-[#081226]"
+            className="col-start-2 row-start-2 w-full min-w-0 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 font-mono text-xs outline-none focus:border-[#0EA5E9] dark:border-[#1E2D4A] dark:bg-[#081226] sm:col-start-3 sm:row-start-1"
           />
           <button
             type="button"
             onClick={() => removeRow(row.id)}
-            className="flex h-8 w-8 items-center justify-center rounded-lg text-slate-400 hover:text-rose-500"
+            className="col-start-3 row-start-1 flex h-8 w-8 items-center justify-center rounded-lg text-slate-400 hover:text-rose-500 sm:col-start-4"
           >
             <Trash2 className="h-3.5 w-3.5" />
           </button>
@@ -88,3 +88,4 @@ export function KeyValueEditor({
     </div>
   );
 }
+
